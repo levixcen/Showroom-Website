@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="LOGIN2.css"> <!-- Link to your new CSS file -->
+</head>
+<body>
+    <nav class="navbar">
+        <img src="Homeimg/DClogo.png" alt="DiamondCut Motors Logo" class="logo">
+        <ul>
+            <li><a href="Home.html">Home</a></li>
+            <li><a href="cars.html">Cars</a></li>
+            <li><a href="showroom.html">Showroom</a></li>
+            <li><a href="aboutus.html">About Us</a></li>
+            <li><a href="login.html" class="btn-login">Login</a></li>
+        </ul>
+    </nav>
+    <div class="container">
+        <h2>Login</h2>
+        <form id="loginForm" >
+            <div class="form-group">
+                <label for="username">Username:</label>
+                <input type="text" id="username" name="username">
+                <span class="error" id="usernameError"></span>
+            </div>
+            <div class="form-group">
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password">
+                <span class="error" id="passwordError"></span>
+            </div>
+            <button type="submit">Sign In</button>
+        </form>
+        <p class="login-link">Don't have an account? <a href="login.html">Register</a></p>
+    </div>
+    <script src="LOGIN2.js"></script>
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 DiamondCut Motors. All rights reserved.</p>
+        </div>
+    </footer>
+    
+</body>
+</html>

@@ -1,0 +1,322 @@
+/* Import Play font from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Play:wght@400;700&display=swap');
+/* Import Raleway font from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@400;700&display=swap');
+
+:root {
+    --primary-color: #15152f;
+    --secondary-color: #c0c0c0;
+    --big-text-color: #EEddcc;
+    --small-text-color: #5a5a76;
+    --max-width: 1200px;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Play', 'Raleway', sans-serif;
+    background-color: #f4f4f4; 
+    color: var(--small-text-color);
+}
+
+.navbar {
+    position: fixed; /* Fixed position */
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: var(--primary-color);
+    padding: 0.50rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 1000;
+}
+
+.navbar .logo {
+    max-width: 100px;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin-left: auto;
+}
+
+.navbar ul li {
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--secondary-color);
+    text-transform: uppercase;
+    transition: color 0.3s, transform 0.3s;
+}
+
+.navbar ul li a {
+    color: var(--secondary-color);
+    text-decoration: none;
+    transition: color 0.3s, transform 0.3s;
+}
+
+.navbar ul li a:hover, .navbar ul li:hover {
+    color: var(--big-text-color);
+    transform: scale(1.1);
+}
+
+.navbar .btn-login {
+    padding: .5rem 1rem;
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--primary-color);
+    background-color: var(--secondary-color);
+    border: none;
+    border-radius: 5px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.navbar .btn-login:hover {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    border: 1px solid var(--secondary-color);
+    transform: scale(1.1);
+}
+
+.video-background {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+#bg-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+.section__container {
+    max-width: var(--max-width);
+    margin: auto;
+    padding: 5rem 1rem;
+}
+
+.section__subheader {
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--primary-color);
+}
+
+.section__header_aboutus {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 3.5rem;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    color: var(--secondary-color);
+    transition: font-size 0.3s, color 0.3s; 
+}
+
+.section__description {
+    margin-bottom: 2rem; /* Add space between text and section header */
+    color: var(--small-text-color);
+    font-family: 'Raleway', sans-serif; 
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.8); /* Add drop shadow */
+    transition: font-size 0.1s; /* Smooth transition */
+}
+
+.section__header_aboutus:hover {
+    font-size: 3rem; /* Larger font size on hover */
+    color: var(--big-text-color); /* Color change on hover */
+}
+
+.btn {
+    padding: .75rem 1.5rem;
+    font-size: 1rem;
+    color: var(--small-text-color);
+    background-color: var(--secondary-color);
+    outline: none;
+    border: none;
+    border-radius: 5px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+.header {
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding-left: 2rem;
+    justify-content: flex-start; /* Align items to the left */
+    margin-bottom: 0px; /* Add margin at the bottom */
+    height: 100vh;
+}
+
+@media screen and (max-width: 768px) {
+    .about-section {
+        padding: 3rem 1rem; /* Adjust padding for smaller screens */
+        text-align: center; /* Center align the text */
+    }
+
+    .section__header_aboutus {
+        font-size: 1.5rem; /* Reduce font size for section header */
+        line-height: 2rem; /* Adjust line height for better readability */
+        margin-bottom: 1rem; /* Reduce margin bottom for tighter spacing */
+    }
+
+    .section__container p {
+        font-size: 0.7rem; /* Reduce font size for paragraphs */
+        margin-bottom: 1.5rem; /* Reduce margin bottom for tighter spacing */
+    }
+
+    .vision-mission-section h3 {
+        font-size: 1.5rem; /* Reduce font size for vision and mission header */
+        margin-bottom: 1rem; /* Reduce margin bottom for tighter spacing */
+    }
+
+    .vision-mission-section p {
+        font-size: 0.9rem; /* Reduce font size for vision and mission paragraphs */
+        margin-bottom: 1.5rem; /* Reduce margin bottom for tighter spacing */
+    }
+}
+
+.social-media img {
+    margin-right: 3%;
+    display: flex;
+    width: 50px;
+}
+
+.header nav ul {
+    display: flex;
+    list-style: none;
+    justify-content: space-around;
+}
+
+.header nav ul li a {
+    color: var(--secondary-color);
+    text-decoration: none;
+}
+
+.header nav ul li a:hover {
+    color: var(--big-text-color);
+}
+
+.about-section {
+    padding: 5rem 1rem;
+    width: 100%;
+    text-align: justify;
+    z-index: 1;
+}
+
+.section__header:hover {
+    font-size: 3rem;
+}
+
+.section__container p {
+    margin-bottom: 2rem;
+    color: var(--secondary-color);
+    font-family: 'Raleway', sans-serif; 
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+    transition: font-size 0.1s;
+}
+
+.section__container p:hover {
+    font-size: 1.2rem;
+}
+
+.vision-mission-section h3 {
+    position: fixed;
+    color: var(--small-text-color);
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    transition: font-size 0.3s;
+}
+
+.vision-mission-section h3:hover {
+    font-size: 2.5rem;
+}
+
+.vision-mission-section p {
+    margin-bottom: 2rem;
+    color: var(--small-text-color);
+    text-align: left-right;
+    font-family: 'Raleway', sans-serif;
+    transition: font-size 0.3s;
+}
+
+.vision-mission-section p:hover {
+    font-size: 1.2rem;
+}
+
+.separator {
+    border-bottom: 1px solid var(--secondary-color);
+    margin: 2rem 0;
+}
+
+.social-media {
+    margin-top: 2rem;
+    margin-left: 9rem;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+}
+
+.insta {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.section__header {
+    padding-left: 9rem;
+    margin-top: 2rem;
+    text-align: left;
+    color: var(--primary-color);
+    font-size: 2rem; /* Font size for section header */
+    margin-bottom: 2rem;
+}
+
+.social-media a {
+    display: inline-block;
+    margin-right: 1rem;
+    color: var(--small-text-color);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+.section__header:hover {
+    font-size: 1.8rem; /* Smaller font size on hover */
+}
+
+.social-media a:hover {
+    color: var(--secondary-color);
+}
+
+.footer-content {
+    margin-top: 10%;
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    text-align: center;
+    padding: 1rem 0;
+}
